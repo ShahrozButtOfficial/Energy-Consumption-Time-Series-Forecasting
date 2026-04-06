@@ -1,6 +1,6 @@
 ﻿# Household-Energy-Forecasting-ARIMA-Prophet-XGBoost
 
-## Clear Repository Name
+## Repository Name
 Repository name: Household-Energy-Forecasting
 
 ## Task Objective
